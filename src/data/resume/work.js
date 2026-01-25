@@ -25,17 +25,6 @@ const work = [
     ],
   },
   {
-    name: 'Huawei Technologies Co., Ltd.',
-    position: 'Computer Vision Research Intern',
-    url: 'https://www.huawei.com/ca/',
-    startDate: '2020-09-01',
-    endDate: '2020-12-31',
-    highlights: [
-      'Led research in self-supervised representation learning and class-agnostic counting, and co-authored the paper about contrastive learning. Mentored by Dr. Hailin Hu and Yuhao Zhou.',
-      'Designed and built the new framework based on supervised contrastive methods that pretrained backbones to improve performance on downstream tasks and alleviate relies on labeled data.',
-    ],
-  },
-  {
     name: 'Ford Motor Company',
     position: 'Firmware Developer',
     url: 'https://www.ford.ca/',

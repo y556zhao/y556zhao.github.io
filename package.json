@@ -64,4 +64,7 @@
       "last 1 safari version"
     ]
   }
+  "reactSnap": {
+    "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"]
+  }
 }

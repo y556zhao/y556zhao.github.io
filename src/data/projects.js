@@ -10,6 +10,7 @@ const data = [
   {
     title: 'Self-Building Labs (SBL)',
     link: projectLinks.sbl,
+    video: 'https://self-building-labs.github.io/self-building-labs-episode-1.mp4',
     image: '/images/projects/sbl.png',
     imageAlt: 'Simulation of a mobile robot connecting two laboratory workstations with robotic arms.',
     date: '2026-10',
@@ -22,6 +23,8 @@ const data = [
   {
     title: 'Dynamic Execution Horizon Prediction (DEHP) for Chunk-based Robot Policies',
     link: projectLinks.dehp,
+    demo: '/images/projects/dehp.mp4',
+    video: 'https://dehp-chunking.github.io/static/videos/dehp-video-v1.mp4',
     image: '/images/projects/dehp.png',
     date: '2026-06',
     desc: 'DEHP learns how many planned actions a robot should execute before it checks its surroundings and replans. The underlying robot policy stays fixed.',
@@ -29,6 +32,9 @@ const data = [
   {
     title: 'AnyPlace: Learning Generalizable Object Placement for Robot Manipulation',
     link: projectLinks.anyplace,
+    demo: '/images/projects/anyplace.mp4',
+    code: 'https://github.com/ac-rad/anyplace',
+    video: 'https://any-place.github.io/static/videos/anyplace-release-final.mp4',
     talks: [
       { label: 'Canadian Physical AI Institute', date: '2026-03-03', link: 'https://luma.com/tp20xcls' },
       { label: 'Accelerate 2025', date: '2025-08-12', link: 'https://2025.accelerateconf.ca/program-2' },
@@ -41,6 +47,7 @@ const data = [
   {
     title: 'ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization',
     link: projectLinks.organa,
+    video: 'https://www.youtube.com/watch?v=N6qMMwJ8hKQ',
     image: '/images/projects/organa.png',
     date: '2024-05',
     desc:
@@ -49,6 +56,8 @@ const data = [
   {
     title: 'MVTrans: Multi-View Perception of Transparent Objects',
     link: projectLinks.mvtrans,
+    code: 'https://github.com/ac-rad/MVTrans',
+    video: 'https://www.youtube.com/watch?v=8Qdc_xWVp-k',
     image: '/images/projects/mvtrans.jpg',
     date: '2023-02',
     desc:

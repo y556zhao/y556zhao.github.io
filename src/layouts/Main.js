@@ -1,47 +1,42 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
-
+import { Link, NavLink } from 'react-router-dom';
 import Analytics from '../components/Template/Analytics';
-import Navigation from '../components/Template/Navigation';
-import SideBar from '../components/Template/SideBar';
 import ScrollToTop from '../components/Template/ScrollToTop';
+import routes from '../data/routes';
 
-const Main = (props) => (
+const Main = ({ children, title, description }) => (
   <HelmetProvider>
     <Analytics />
     <ScrollToTop />
-    <Helmet
-      titleTemplate="%s | Yuchi(Allan) Zhao"
-      defaultTitle="Yuchi(Allan) Zhao"
-      defer={false}
-    >
-      {props.title && <title>{props.title}</title>}
-      <meta name="description" content={props.description} />
+    <Helmet titleTemplate="%s | Yuchi (Allan) Zhao" defaultTitle="Yuchi (Allan) Zhao" defer={false}>
+      {title && <title>{title}</title>}
+      <meta name="description" content={description} />
     </Helmet>
-    <div id="wrapper">
-      <Navigation />
-      <div id="main">{props.children}</div>
-      {props.fullPage ? null : <SideBar />}
-    </div>
+    <header id="header">
+      <div className="wrap bar">
+        <Link to="/" className="brand">
+          Allan Zhao
+        </Link>
+        <nav aria-label="Main">
+          {routes.map(({ path, label }) => <NavLink key={path} to={path}>{label}</NavLink>)}
+        </nav>
+      </div>
+    </header>
+    <main className="wrap">{children}</main>
+    <footer className="wrap">
+      <span>© Yuchi (Allan) Zhao</span>
+      <a href="#header">Back to top ↑</a>
+    </footer>
   </HelmetProvider>
 );
 
 Main.propTypes = {
-  children: PropTypes.oneOfType([
-    PropTypes.arrayOf(PropTypes.node),
-    PropTypes.node,
-  ]),
-  fullPage: PropTypes.bool,
+  children: PropTypes.node,
   title: PropTypes.string,
   description: PropTypes.string,
 };
-
-Main.defaultProps = {
-  children: null,
-  fullPage: false,
-  title: null,
-  description: "Yuchi(Allan) Zhao's personal website.",
-};
+Main.defaultProps = { children: null, title: '', description: 'Robotics research by Yuchi (Allan) Zhao.' };
 
 export default Main;

@@ -95,6 +95,7 @@ const papers = [
         coFirstCount: 3,
         project: projectLinks.organa,
         venue: 'Matter',
+        cover: 'https://www.linkedin.com/posts/mattercellpress_feb-05-2025-activity-7293254295225794560-9cwE',
         link: 'https://doi.org/10.1016/j.matt.2024.10.015',
       },
     ],

@@ -1,49 +1,31 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-
 import Main from '../layouts/Main';
-
 import Education from '../components/Resume/Education';
 import Experience from '../components/Resume/Experience';
-import Courses from '../components/Resume/Courses';
-import References from '../components/Resume/References';
-
-import courses from '../data/resume/courses';
 import degrees from '../data/resume/degrees';
 import work from '../data/resume/work';
 
-// NOTE: sections are displayed in order defined.
-const sections = {
-  Education: () => <Education data={degrees} />,
-  Experience: () => <Experience data={work} />,
-  Courses: () => <Courses data={courses} />,
-  References: () => <References />,
-};
-
 const Resume = () => (
-  <Main
-    title="Resume"
-    description="Yuchi (Allan) Zhao’s education and research experience in robotics, including the NVIDIA Seattle Robotics Lab and the University of Toronto."
-  >
-    <article className="post" id="resume">
-      <header>
-        <div className="title">
-          <h2>
-            <Link to="resume">Resume</Link>
-          </h2>
-          <div className="link-container">
-            {Object.keys(sections).map((sec) => (
-              <h4 key={sec}>
-                <a href={`#${sec.toLowerCase()}`}>{sec}</a>
-              </h4>
-            ))}
-          </div>
-        </div>
-      </header>
-      {Object.entries(sections).map(([name, Section]) => (
-        <Section key={name} />
-      ))}
-    </article>
+  <Main title="Experience" description="Yuchi (Allan) Zhao’s research experience, education and teaching.">
+    <div id="resume">
+      <h1>Experience</h1>
+      <Experience data={work} />
+      <Education data={degrees} />
+      <h3>Teaching</h3>
+      <p>Teaching assistant at the University of Toronto</p>
+      <ul>
+        <li>CSC491/2600 · Capstone Design Course</li>
+        <li>CSC413/2516 · Neural Networks and Deep Learning</li>
+      </ul>
+      <h3>Scholarships and awards</h3>
+      <ul>
+        <li>2023 · ICRA Travel Grant</li>
+        <li>2023 · University of Waterloo Sandford Fleming Travel Awards</li>
+        <li>2022 · University of Waterloo Engineer of the Future Fund</li>
+        <li>2019 · University of Waterloo President Scholarship of Distinction</li>
+        <li>2018 · Canada Governor General Award</li>
+      </ul>
+    </div>
   </Main>
 );
 

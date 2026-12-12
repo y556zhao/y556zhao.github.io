@@ -1,25 +1,8 @@
 const routes = [
-  {
-    index: true,
-    label: 'Yuchi(Allan) Zhao',
-    path: '/',
-  },
-  {
-    label: 'Projects & Papers',
-    path: '/projects',
-  },
-  {
-    label: 'Resume',
-    path: '/resume',
-  },
-  {
-    label: 'Stats',
-    path: '/stats',
-  },
-  {
-    label: 'Contact',
-    path: '/contact',
-  },
+  { label: 'Home', path: '/' },
+  { label: 'Publications', path: '/projects' },
+  { label: 'Experience', path: '/resume' },
+  { label: 'Contact', path: '/contact' },
 ];
 
 export default routes;

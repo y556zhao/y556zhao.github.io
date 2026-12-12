@@ -12,7 +12,7 @@ export const scholarUrl = 'https://scholar.google.com/citations?user=14RMAx0AAAA
 const data = [
   {
     link: 'https://github.com/y556zhao',
-    label: 'Github',
+    label: 'GitHub',
     icon: faGithub,
   },
   {

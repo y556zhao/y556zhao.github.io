@@ -49,9 +49,9 @@ describe('renders the app', () => {
     await act(async () => {
       await contactLink.click();
     });
-    expect(document.title).toContain('Projects |');
+    expect(document.title).toContain('Publications |');
     expect(document.querySelectorAll('.paper-year li > a')).toHaveLength(12);
-    expect(document.querySelectorAll('#projects .mini-post')).toHaveLength(6);
+    expect(document.querySelector('.mini-post')).toBeNull();
     const names = [...document.querySelectorAll('.authors strong')];
     expect(names.map((el) => el.textContent)).toEqual(Array(12).fill('Yuchi Zhao'));
     const roles = [...document.querySelectorAll('.author-role')];
@@ -59,19 +59,23 @@ describe('renders the app', () => {
     expect(window.location.pathname).toBe('/projects');
   });
 
-  it('can navigate to /stats', async () => {
-    expect.assertions(5);
-    const contactLink = document.querySelector(
-      '#header nav a[href="/stats"]',
-    );
-    expect(contactLink).toBeInTheDocument();
-    await act(async () => {
-      await contactLink.click();
-    });
-    expect(document.title).toContain('Stats |');
-    expect(window.location.pathname).toBe('/stats');
-    expect(global.fetch).toHaveBeenCalledTimes(1);
-    expect(jsonMock).toHaveBeenCalledTimes(1);
+  it('shows the research sections in order and expands the news archive', async () => {
+    await act(async () => { document.querySelector('#header nav a[href="/"]').click(); });
+    expect(document.querySelectorAll('#updates li')).toHaveLength(5);
+    expect(document.querySelector('#updates')).toHaveTextContent('May 2026I joined the NVIDIA');
+    await act(async () => { document.querySelector('.news button').click(); });
+    expect(document.querySelectorAll('#updates li')).toHaveLength(8);
+    expect([...document.querySelectorAll('main h2')].map((h) => h.textContent))
+      .toEqual(['Recent news', 'Selected research']);
+    expect(document.querySelectorAll('#projects .mini-post')).toHaveLength(6);
+    expect(document.querySelector('.paper-year')).toBeNull();
+    expect(document.querySelector('#updates')).toHaveTextContent('cover of Matter');
+  });
+
+  it('keeps experience online without a CV download', async () => {
+    await act(async () => { document.querySelector('#header nav a[href="/resume"]').click(); });
+    expect(document.querySelector('#resume')).toHaveTextContent('NVIDIA Seattle Robotics Lab');
+    expect(document.querySelector('a[download], a[href$=".pdf"]')).toBeNull();
   });
 
   it('can navigate to /contact', async () => {

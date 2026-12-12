@@ -5,13 +5,21 @@
  * @property {string} name - Name of the company
  * @property {string} position - Position title
  * @property {string} url - Company website
- * @property {string} startDate - Start date of the position in YYYY-MM-DD format
+ * @property {string|undefined} startDate - Start date of the position in YYYY-MM-DD format
  * @property {string|undefined} endDate - End date of the position in YYYY-MM-DD format.
- * If undefined, the position is still active.
+ * A start date without an end date indicates an active position.
  * @property {string|undefined} summary - html/markdown summary of the position
  * @property {string[]} highlights - plain text highlights of the position (bulleted list)
  */
 const work = [
+  {
+    name: 'NVIDIA Seattle Robotics Lab',
+    position: 'Research Scientist Intern',
+    url: 'https://research.nvidia.com/labs/srl/',
+    highlights: [
+      'Worked with Caelan Reed Garrett, Jie Xu, Wei Yang, and Yash Narang on robot manipulation for laboratory automation.',
+    ],
+  },
   {
     name: 'University of Toronto',
     position: 'Research Associate',

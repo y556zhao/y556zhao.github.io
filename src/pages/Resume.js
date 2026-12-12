@@ -23,7 +23,7 @@ const sections = {
 const Resume = () => (
   <Main
     title="Resume"
-    description="Yuchi(Allan) Zhao's Resume. Smile Identity, Arthena, Matroid, YC, Skeptical Investments, Stanford ICME, Planet, and Facebook."
+    description="Yuchi (Allan) Zhao’s education and research experience in robotics, including the NVIDIA Seattle Robotics Lab and the University of Toronto."
   >
     <article className="post" id="resume">
       <header>

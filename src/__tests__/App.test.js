@@ -39,24 +39,30 @@ describe('renders the app', () => {
   it('should render the app', async () => {
     expect(document.body).toBeInTheDocument();
   });
-  
+
   it('can navigate to /projects', async () => {
-    expect.assertions(3);
+    expect.assertions(7);
     const contactLink = document.querySelector(
-      '#header > nav > ul > li:nth-child(3) > a',
+      '#header nav a[href="/projects"]',
     );
     expect(contactLink).toBeInTheDocument();
     await act(async () => {
       await contactLink.click();
     });
     expect(document.title).toContain('Projects |');
+    expect(document.querySelectorAll('.paper-year li > a')).toHaveLength(12);
+    expect(document.querySelectorAll('#projects .mini-post')).toHaveLength(6);
+    const names = [...document.querySelectorAll('.authors strong')];
+    expect(names.map((el) => el.textContent)).toEqual(Array(12).fill('Yuchi Zhao'));
+    const roles = [...document.querySelectorAll('.author-role')];
+    expect(roles.filter((el) => el.textContent === 'Equal contribution')).toHaveLength(7);
     expect(window.location.pathname).toBe('/projects');
   });
 
   it('can navigate to /stats', async () => {
     expect.assertions(5);
     const contactLink = document.querySelector(
-      '#header > nav > ul > li:nth-child(4) > a',
+      '#header nav a[href="/stats"]',
     );
     expect(contactLink).toBeInTheDocument();
     await act(async () => {
@@ -71,7 +77,7 @@ describe('renders the app', () => {
   it('can navigate to /contact', async () => {
     expect.assertions(3);
     const contactLink = document.querySelector(
-      '#header > nav > ul > li:nth-child(5) > a',
+      '#header nav a[href="/contact"]',
     );
     expect(contactLink).toBeInTheDocument();
     await act(async () => {

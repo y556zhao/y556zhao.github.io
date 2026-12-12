@@ -1,8 +1,10 @@
 # Intro
 
-I am currently a PhD student at the [Matter Lab](https://www.matter.toronto.edu/) of University of Toronto and the [Vector Institute](https://vectorinstitute.ai/), supervised by [Prof. Alán Aspuru-Guzik](https://www.matter.toronto.edu/basic-content-page/about-alan), [Prof. Florian Shkurti](https://www.cs.toronto.edu/~florian/) and [Prof. Animesh Garg](https://animesh.garg.tech/). I recently graduated from Univeristy of Waterloo Mechatronics Engineering where I completed 6 internships in industry and academia. 
-<br><br>
-I am interested in building robots that leverage multimodal inputs, including vision, language, and tactile sensing that allow robots to quickly adapt to unstructured environments, efficiently learn to solve complex tasks, and closely interact with humans. Specifically, my interest lies in applying these advancements to self-driving laboratories for accelerating materials discovery. Checkout my projects for more details. 
+I’m a PhD student in computer science at the University of Toronto’s [Matter Lab](https://www.matter.toronto.edu/) and the [Vector Institute](https://vectorinstitute.ai/). My supervisors are [Prof. Alán Aspuru-Guzik](https://www.matter.toronto.edu/basic-content-page/about-alan) and [Prof. Florian Shkurti](https://www.cs.toronto.edu/~florian/). I’m also currently a Research Scientist Intern at the [NVIDIA Seattle Robotics Lab](https://research.nvidia.com/labs/srl/), where I work on robot manipulation for laboratory automation.
+
+My research explores how robots can combine vision, language, and touch to handle unfamiliar objects and work alongside people. I’m especially interested in how self-driving laboratories can accelerate materials discovery. See my [projects and papers](/projects).
+
+I earned my bachelor’s degree in mechatronics engineering at the University of Waterloo, where I completed six internships in industry and academia.
 
 # Teaching
 - TA of CSC491/2600 Capstone Design Course

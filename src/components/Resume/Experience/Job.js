@@ -13,11 +13,12 @@ const Job = ({
       <h4>
         <a href={url}>{name}</a> - {position}
       </h4>
-      <p className="daterange">
-        {' '}
-        {dayjs(startDate).format('MMMM YYYY')} -{' '}
-        {endDate ? dayjs(endDate).format('MMMM YYYY') : 'PRESENT'}
-      </p>
+      {startDate && (
+        <p className="daterange">
+          {dayjs(startDate).format('MMMM YYYY')} -{' '}
+          {endDate ? dayjs(endDate).format('MMMM YYYY') : 'PRESENT'}
+        </p>
+      )}
     </header>
     {summary ? (
       <Markdown
@@ -49,7 +50,7 @@ Job.propTypes = {
     name: PropTypes.string.isRequired,
     position: PropTypes.string.isRequired,
     url: PropTypes.string.isRequired,
-    startDate: PropTypes.string.isRequired,
+    startDate: PropTypes.string,
     endDate: PropTypes.string,
     summary: PropTypes.string,
     highlights: PropTypes.arrayOf(PropTypes.string.isRequired),

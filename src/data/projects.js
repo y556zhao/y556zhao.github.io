@@ -1,31 +1,63 @@
+export const projectLinks = {
+  sbl: 'https://self-building-labs.github.io/',
+  dehp: 'https://dehp-chunking.github.io/',
+  anyplace: 'https://any-place.github.io/',
+  organa: 'https://ac-rad.github.io/organa/',
+  mvtrans: 'https://ac-rad.github.io/MVTrans/',
+};
+
 const data = [
   {
-    title: 'AnyPlace: Learning Generalized Object Placement for Robot Manipulation',
-    link: 'https://any-place.github.io/',
+    title: 'Self-Building Labs (SBL)',
+    link: projectLinks.sbl,
+    image: '/images/projects/sbl.png',
+    imageAlt: 'Simulation of a mobile robot connecting two laboratory workstations with robotic arms.',
+    date: '2026-10',
+    desc: 'Self-Building Labs develops the robot skills needed for a new experiment. AI agents test each step in a digital twin of the lab before transferring it to physical robots.',
+    coverage: [
+      { label: 'Nature', link: 'https://www.nature.com/articles/d41586-026-03587-x' },
+      { label: 'MIT Technology Review China', link: 'https://www.mittrchina.com/news/detail/17209' },
+    ],
+  },
+  {
+    title: 'Dynamic Execution Horizon Prediction (DEHP) for Chunk-based Robot Policies',
+    link: projectLinks.dehp,
+    image: '/images/projects/dehp.png',
+    date: '2026-06',
+    desc: 'DEHP learns how many planned actions a robot should execute before it checks its surroundings and replans. The underlying robot policy stays fixed.',
+  },
+  {
+    title: 'AnyPlace: Learning Generalizable Object Placement for Robot Manipulation',
+    link: projectLinks.anyplace,
+    talks: [
+      { label: 'Canadian Physical AI Institute', date: '2026-03-03', link: 'https://luma.com/tp20xcls' },
+      { label: 'Accelerate 2025', date: '2025-08-12', link: 'https://2025.accelerateconf.ca/program-2' },
+    ],
     image: '/images/projects/anyplace.png',
     date: '2025-02-05',
     desc:
-      'We propose AnyPlace, a two-stage method trained entirely on synthetic data, capable of predicting a wide range of feasible placement poses for real-world tasks. ',
+      'AnyPlace learns from synthetic data to predict where a robot can insert, stack, or hang objects in real-world environments.',
   },
   {
-    title: 'ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization - Accepted by Matter Journal',
-    link: 'https://ac-rad.github.io/organa/',
+    title: 'ORGANA: A Robotic Assistant for Automated Chemistry Experimentation and Characterization',
+    link: projectLinks.organa,
     image: '/images/projects/organa.png',
     date: '2024-05',
     desc:
-      'we propose a human-friendly and flexible robotic system, ORGANA, that automates a diverse set of chemistry experiments. It is capable of interacting with chemists in the lab through natural language, using Large Language Models (LLMs). ',
+      'Chemists can give ORGANA instructions in natural language. The robot uses a language model to plan and carry out experiments.',
   },
   {
-    title: 'MVTrans: Multi-View Perception of Transparent Objects - Accepted by ICRA 2023',
-    link: 'https://ac-rad.github.io/MVTrans/',
+    title: 'MVTrans: Multi-View Perception of Transparent Objects',
+    link: projectLinks.mvtrans,
     image: '/images/projects/mvtrans.jpg',
     date: '2023-02',
     desc:
-      'Our proposed method, MVTrans, is an end-to-end multi-view architecture with multiple perception capabilities, including depth estimation, segmentation, and pose estimation. Additionally, we establish a novel procedural photo-realistic dataset generation pipeline and create a large-scale transparent object detection dataset, Syn-TODD, which is suitable for training networks with all three modalities, RGB-D, stereo and multi-view RGB. ',
+      'MVTrans combines multiple camera views to segment transparent objects and estimate their depth and pose. We also created Syn-TODD, a synthetic dataset for training and evaluating these models.',
   },
   {
-    title: 'RoboFeeder: An Autonomous Robotic System for In-mouth Feeding with Closed-loop Control - Featured by Kinova Robotics',
+    title: 'RoboFeeder: An Autonomous Robotic System for In-mouth Feeding with Closed-loop Control',
     link: 'https://www.kinovarobotics.com/resource/robofeeder-an-autonomous-robotic-system-for-in-mouth-feeding-with-closed-loop-control',
+    coverage: [{ label: 'Kinova Robotics', link: 'https://www.kinovarobotics.com/resource/robofeeder-an-autonomous-robotic-system-for-in-mouth-feeding-with-closed-loop-control' }],
     image: '/images/projects/robofeeder.png',
     date: '2023-05',
     desc:

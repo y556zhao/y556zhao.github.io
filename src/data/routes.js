@@ -5,7 +5,7 @@ const routes = [
     path: '/',
   },
   {
-    label: 'Projects',
+    label: 'Projects & Papers',
     path: '/projects',
   },
   {

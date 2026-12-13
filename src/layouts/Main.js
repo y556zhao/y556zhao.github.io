@@ -17,7 +17,7 @@ const Main = ({ children, title, description }) => (
     <header id="header">
       <div className="wrap bar">
         <Link to="/" className="brand">
-          Allan Zhao
+          Yuchi(Allan) Zhao
         </Link>
         <nav aria-label="Main">
           {routes.map(({ path, label }) => <NavLink key={path} to={path}>{label}</NavLink>)}
